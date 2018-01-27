@@ -2,7 +2,7 @@
 
 Use a Pair class that extend SimpleEntry for more ease of use in Java Streams
 
-    Map<String,Person> personById = persons.stream()
+    Map<String,Person> personsById = persons.stream()
         .map(p -> new Pair<>(p.getId(),p))
         .collect(Pair.toMap());
 
