@@ -15,5 +15,5 @@ Use a Pair class that extend SimpleEntry for more ease of use in Java Streams
         .collect(Pair.counting());
 
     Map<Integer,Long> numberOfPersonByAgeSorted = persons.stream()
-        map(p -> new Pair<>(p.getAge(),p))
+        .map(p -> new Pair<>(p.getAge(),p))
         .collect(Pair.counting());
